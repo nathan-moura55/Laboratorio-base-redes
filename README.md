@@ -81,8 +81,6 @@ As redes internas do VirtualBox são isoladas por padrão, sem acesso à interne
 
 Como a Rede Interna é isolada, o instalador do Alpine (`setup-alpine`) não conseguia baixar os pacotes necessários (mirror inacessível). **Solução:** o adaptador de rede foi temporariamente reconectado a **NAT** (com IP via DHCP) só durante a instalação de cada VM; depois de instalado o sistema e as ferramentas necessárias (incluindo `tcpdump`), o adaptador foi revertido para a Rede Interna correta.
 
-![tcpdump rodando via NAT na Rot, durante a instalação](img/3.png)
-
 ## Configuração de IP
 
 Com o sistema instalado, o endereço IP de cada máquina foi configurado via linha de comando, seguindo o planejamento definido:
@@ -130,7 +128,7 @@ Com tudo configurado, foi realizado teste de conectividade entre hosts de sub-re
 
 Conexão e comunicação entre hosts e redes validadas com sucesso.
 
-![Configuração de ip de VMs](img/configurado.png)
+![Configuração de ip de VMs](img/3.png)
 
 ## Configuração persistente (IP estático permanente)
 
