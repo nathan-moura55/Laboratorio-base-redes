@@ -1,4 +1,4 @@
-# Laboratório de Redes 1 — Endereçamento IP, Virtualização e Comunicação entre Hosts
+# Laboratório de Redes — Endereçamento IP, Virtualização e Comunicação entre Hosts
 
 Simulação de duas redes de uma empresa fictícia (Financeiro e TI), isoladas uma da outra e conectadas por um roteador Linux configurado manualmente via linha de comando, construído do zero com VirtualBox e Alpine Linux, em hardware limitado.
 
